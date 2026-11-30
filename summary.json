@@ -1,0 +1,15 @@
+{
+  "holdout_rmse_lgb": 2053.2,
+  "holdout_mae_lgb": 1465.2,
+  "holdout_mape_lgb": 4.7,
+  "holdout_rmse_seasonal_naive": 5376.3,
+  "holdout_rmse_original_arima": 8106.1,
+  "lgb_rmse_vs_seasonal_naive_%": 61.8,
+  "lgb_rmse_vs_original_arima_%": 74.7,
+  "cv_rmse_lgb": 1295.4,
+  "cv_rmse_seasonal_naive": 2363.8,
+  "interval_80_coverage_raw_%": 33.3,
+  "interval_80_coverage_conformal_%": 72.6,
+  "best_model_on_holdout": "LightGBM (tuned)",
+  "top_shap_features": "same-hour-last-week load, yesterday's load, day of week"
+}
